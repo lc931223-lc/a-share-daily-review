@@ -1,6 +1,6 @@
 {
   "date": "2026-09-08",
-  "run_id": "47091187844",
+  "run_id": "47125537058",
   "workflow_run_attempt": "1",
   "workflow_retry_count": 2,
   "credential_health": {
@@ -48,7 +48,7 @@
       },
       {
         "dataset": "sse_margin",
-        "status": "FAIL",
+        "status": "PASS",
         "data_date": "2026-09-08"
       },
       {
@@ -183,16 +183,16 @@
   "is_trade_day": true,
   "calendar_status": "CHECKED",
   "market_closed": true,
-  "pipeline_started_at": "2026-12-03T19:04:28.742113+08:00",
-  "pipeline_completed_at": "2026-12-03T19:04:31.181391+08:00",
+  "pipeline_started_at": "2026-12-03T22:27:24.307852+08:00",
+  "pipeline_completed_at": "2026-12-03T22:27:26.651837+08:00",
   "steps": {
     "daily_data_preflight": {
       "status": "PASS",
       "artifact_path": null,
       "source_date": null,
       "quality": "PASS",
-      "started_at": "2026-12-03T19:04:28.742113+08:00",
-      "completed_at": "2026-12-03T19:04:30.086073+08:00",
+      "started_at": "2026-12-03T22:27:24.307852+08:00",
+      "completed_at": "2026-12-03T22:27:25.571478+08:00",
       "error": null,
       "retry_count": 0,
       "reused": false,
@@ -203,8 +203,8 @@
       "artifact_path": null,
       "source_date": null,
       "quality": null,
-      "started_at": "2026-12-03T19:04:30.086343+08:00",
-      "completed_at": "2026-12-03T19:04:31.115622+08:00",
+      "started_at": "2026-12-03T22:27:25.571780+08:00",
+      "completed_at": "2026-12-03T22:27:26.589967+08:00",
       "error": "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']",
       "retry_count": 2,
       "reused": false,
@@ -265,8 +265,8 @@
       "detail": "no probable plaintext secrets found"
     }
   ],
-  "started_at": "2026-12-03T19:04:28.742113+08:00",
-  "completed_at": "2026-12-03T19:04:31.181391+08:00",
+  "started_at": "2026-12-03T22:27:24.307852+08:00",
+  "completed_at": "2026-12-03T22:27:26.651837+08:00",
   "blocker": [
     "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']"
   ],
@@ -312,7 +312,7 @@
       },
       {
         "dataset": "sse_margin",
-        "status": "FAIL",
+        "status": "PASS",
         "data_date": "2026-09-08"
       },
       {
