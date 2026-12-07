@@ -10440,5 +10440,41 @@
     "verification_basis": "ISSUER_OWN_PRODUCT_BODY",
     "observation_mode": "LIVE_OBSERVED",
     "parser_version": "COMPANY_EVIDENCE_V2"
+  },
+  {
+    "source": "巨潮资讯",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710448.PDF",
+    "source_path": "data/raw/opportunity_radar/body_receipts/d6b7fd89284d685cdbf04b309659c8a7e1c98508d71d8fd583097695afb3f468.json",
+    "first_seen_at": "2026-12-07T16:01:03.428586+08:00",
+    "provenance": {
+      "sha256": "db4b7dd97fc020779ad8f455897c9b70f6ed88b1285bac23defea6a51734fb3d",
+      "raw_sha256": "aa25914015edfbc3a7d07a2faae87569fde72bfdd3e0f0dfeadf1bc0551c642c",
+      "raw_path": "data/raw/opportunity_radar/bodies/aa25914015edfbc3a7d07a2faae87569fde72bfdd3e0f0dfeadf1bc0551c642c.pdf",
+      "kind": "SOURCE_BODY"
+    },
+    "source_tier": 1,
+    "published_at": "2026-12-07",
+    "source_date": "2026-12-07",
+    "event_date": "2026-12-07",
+    "from": "树脂",
+    "to": "久日新材",
+    "stock_code": "688199",
+    "stock_name": "久日新材",
+    "company_name": "久日新材",
+    "upstream_theme": "PCB/CCL",
+    "downstream_theme": "PCB/CCL",
+    "relationship_type": "material_supplier",
+    "product": "树脂",
+    "revenue_exposure": null,
+    "profit_exposure": null,
+    "customer_exposure": null,
+    "capacity_exposure": null,
+    "evidence": "TOPCO 是一家总部位于荷兰瓦尔韦克的控股公司，主营业务范围：生产和销售光引发剂、能量固化树脂及添加剂等",
+    "evidence_date": "2026-12-07",
+    "confidence": 1.0,
+    "relation_status": "VERIFIED",
+    "verification_basis": "ISSUER_OWN_PRODUCT_BODY",
+    "observation_mode": "LIVE_OBSERVED",
+    "parser_version": "COMPANY_EVIDENCE_V2"
   }
 ]
