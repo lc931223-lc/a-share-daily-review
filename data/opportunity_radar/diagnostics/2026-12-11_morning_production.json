@@ -1,0 +1,11 @@
+{
+  "trade_date": "2026-12-11",
+  "snapshot": "MORNING",
+  "observed_at": "2026-12-11T09:27:39.615697+08:00",
+  "status": "FAILED",
+  "run_id": "48690083901",
+  "retry_count": 1,
+  "sources": [],
+  "blocker": "MORNING_FREEZE_DEADLINE_PASSED_USE_REPLAY",
+  "error_type": "ValueError"
+}
