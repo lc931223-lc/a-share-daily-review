@@ -1,6 +1,6 @@
 {
   "date": "2026-09-08",
-  "run_id": "48908611453",
+  "run_id": "48912928952",
   "workflow_run_attempt": "1",
   "workflow_retry_count": 2,
   "credential_health": {
@@ -68,7 +68,7 @@
       },
       {
         "dataset": "concept_fund_flow_current",
-        "status": "PASS",
+        "status": "FAIL",
         "data_date": null
       },
       {
@@ -183,16 +183,16 @@
   "is_trade_day": true,
   "calendar_status": "CHECKED",
   "market_closed": true,
-  "pipeline_started_at": "2026-12-12T08:59:21.185826+08:00",
-  "pipeline_completed_at": "2026-12-12T08:59:23.470351+08:00",
+  "pipeline_started_at": "2026-12-12T09:34:06.832099+08:00",
+  "pipeline_completed_at": "2026-12-12T09:34:09.637728+08:00",
   "steps": {
     "daily_data_preflight": {
       "status": "PASS",
       "artifact_path": null,
       "source_date": null,
       "quality": "PASS",
-      "started_at": "2026-12-12T08:59:21.185826+08:00",
-      "completed_at": "2026-12-12T08:59:22.747763+08:00",
+      "started_at": "2026-12-12T09:34:06.832099+08:00",
+      "completed_at": "2026-12-12T09:34:09.030452+08:00",
       "error": null,
       "retry_count": 0,
       "reused": false,
@@ -203,8 +203,8 @@
       "artifact_path": null,
       "source_date": null,
       "quality": null,
-      "started_at": "2026-12-12T08:59:22.748016+08:00",
-      "completed_at": "2026-12-12T08:59:23.422775+08:00",
+      "started_at": "2026-12-12T09:34:09.030698+08:00",
+      "completed_at": "2026-12-12T09:34:09.598834+08:00",
       "error": "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']",
       "retry_count": 2,
       "reused": false,
@@ -265,8 +265,8 @@
       "detail": "no probable plaintext secrets found"
     }
   ],
-  "started_at": "2026-12-12T08:59:21.185826+08:00",
-  "completed_at": "2026-12-12T08:59:23.470351+08:00",
+  "started_at": "2026-12-12T09:34:06.832099+08:00",
+  "completed_at": "2026-12-12T09:34:09.637728+08:00",
   "blocker": [
     "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']"
   ],
@@ -332,7 +332,7 @@
       },
       {
         "dataset": "concept_fund_flow_current",
-        "status": "PASS",
+        "status": "FAIL",
         "data_date": null
       },
       {
