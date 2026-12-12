@@ -1,6 +1,6 @@
 {
   "date": "2026-09-08",
-  "run_id": "48912928952",
+  "run_id": "48917120217",
   "workflow_run_attempt": "1",
   "workflow_retry_count": 2,
   "credential_health": {
@@ -68,7 +68,7 @@
       },
       {
         "dataset": "concept_fund_flow_current",
-        "status": "FAIL",
+        "status": "PASS",
         "data_date": null
       },
       {
@@ -83,7 +83,7 @@
       },
       {
         "dataset": "tushare_stock_basic",
-        "status": "FAIL",
+        "status": "PASS",
         "data_date": "2026-09-08"
       },
       {
@@ -183,16 +183,16 @@
   "is_trade_day": true,
   "calendar_status": "CHECKED",
   "market_closed": true,
-  "pipeline_started_at": "2026-12-12T09:34:06.832099+08:00",
-  "pipeline_completed_at": "2026-12-12T09:34:09.637728+08:00",
+  "pipeline_started_at": "2026-12-12T10:13:19.441935+08:00",
+  "pipeline_completed_at": "2026-12-12T10:13:21.958172+08:00",
   "steps": {
     "daily_data_preflight": {
       "status": "PASS",
       "artifact_path": null,
       "source_date": null,
       "quality": "PASS",
-      "started_at": "2026-12-12T09:34:06.832099+08:00",
-      "completed_at": "2026-12-12T09:34:09.030452+08:00",
+      "started_at": "2026-12-12T10:13:19.441935+08:00",
+      "completed_at": "2026-12-12T10:13:21.157373+08:00",
       "error": null,
       "retry_count": 0,
       "reused": false,
@@ -203,8 +203,8 @@
       "artifact_path": null,
       "source_date": null,
       "quality": null,
-      "started_at": "2026-12-12T09:34:09.030698+08:00",
-      "completed_at": "2026-12-12T09:34:09.598834+08:00",
+      "started_at": "2026-12-12T10:13:21.157626+08:00",
+      "completed_at": "2026-12-12T10:13:21.908367+08:00",
       "error": "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']",
       "retry_count": 2,
       "reused": false,
@@ -265,8 +265,8 @@
       "detail": "no probable plaintext secrets found"
     }
   ],
-  "started_at": "2026-12-12T09:34:06.832099+08:00",
-  "completed_at": "2026-12-12T09:34:09.637728+08:00",
+  "started_at": "2026-12-12T10:13:19.441935+08:00",
+  "completed_at": "2026-12-12T10:13:21.958172+08:00",
   "blocker": [
     "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']"
   ],
@@ -332,7 +332,7 @@
       },
       {
         "dataset": "concept_fund_flow_current",
-        "status": "FAIL",
+        "status": "PASS",
         "data_date": null
       },
       {
@@ -347,7 +347,7 @@
       },
       {
         "dataset": "tushare_stock_basic",
-        "status": "FAIL",
+        "status": "PASS",
         "data_date": "2026-09-08"
       },
       {
