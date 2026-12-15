@@ -1,0 +1,8 @@
+{
+  "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+  "source": "TWSE",
+  "retrieved_at": "2026-12-16T03:32:35.842897+08:00",
+  "raw_path": "data/raw/opportunity_radar/bodies/a315577c570272ef51f08ef214e69f7a925c13fb53f8898144e4407f5f4e1f1d.bin",
+  "raw_sha256": "a315577c570272ef51f08ef214e69f7a925c13fb53f8898144e4407f5f4e1f1d",
+  "extracted_text": null
+}
