@@ -1,6 +1,6 @@
 {
   "date": "2026-09-08",
-  "run_id": "49459992406",
+  "run_id": "49467375557",
   "workflow_run_attempt": "1",
   "workflow_retry_count": 2,
   "credential_health": {
@@ -83,7 +83,7 @@
       },
       {
         "dataset": "tushare_stock_basic",
-        "status": "FAIL",
+        "status": "PASS",
         "data_date": "2026-09-08"
       },
       {
@@ -183,16 +183,16 @@
   "is_trade_day": true,
   "calendar_status": "CHECKED",
   "market_closed": true,
-  "pipeline_started_at": "2026-12-15T12:11:15.961632+08:00",
-  "pipeline_completed_at": "2026-12-15T12:11:18.230563+08:00",
+  "pipeline_started_at": "2026-12-15T13:06:27.624084+08:00",
+  "pipeline_completed_at": "2026-12-15T13:06:30.151605+08:00",
   "steps": {
     "daily_data_preflight": {
       "status": "PASS",
       "artifact_path": null,
       "source_date": null,
       "quality": "PASS",
-      "started_at": "2026-12-15T12:11:15.961632+08:00",
-      "completed_at": "2026-12-15T12:11:17.520092+08:00",
+      "started_at": "2026-12-15T13:06:27.624084+08:00",
+      "completed_at": "2026-12-15T13:06:29.453589+08:00",
       "error": null,
       "retry_count": 0,
       "reused": false,
@@ -203,8 +203,8 @@
       "artifact_path": null,
       "source_date": null,
       "quality": null,
-      "started_at": "2026-12-15T12:11:17.520405+08:00",
-      "completed_at": "2026-12-15T12:11:18.194012+08:00",
+      "started_at": "2026-12-15T13:06:29.453856+08:00",
+      "completed_at": "2026-12-15T13:06:30.109272+08:00",
       "error": "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']",
       "retry_count": 2,
       "reused": false,
@@ -265,8 +265,8 @@
       "detail": "no probable plaintext secrets found"
     }
   ],
-  "started_at": "2026-12-15T12:11:15.961632+08:00",
-  "completed_at": "2026-12-15T12:11:18.230563+08:00",
+  "started_at": "2026-12-15T13:06:27.624084+08:00",
+  "completed_at": "2026-12-15T13:06:30.151605+08:00",
   "blocker": [
     "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']"
   ],
@@ -347,7 +347,7 @@
       },
       {
         "dataset": "tushare_stock_basic",
-        "status": "FAIL",
+        "status": "PASS",
         "data_date": "2026-09-08"
       },
       {
