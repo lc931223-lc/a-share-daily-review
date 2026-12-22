@@ -1,0 +1,11 @@
+{
+  "trade_date": "2026-12-22",
+  "snapshot": "EOD",
+  "observed_at": "2026-12-22T14:38:24.974152+08:00",
+  "status": "FAILED",
+  "run_id": "50991928436",
+  "retry_count": 1,
+  "sources": [],
+  "blocker": "MARKET_NOT_CLOSED",
+  "error_type": "ValueError"
+}
