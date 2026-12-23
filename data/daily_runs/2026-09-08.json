@@ -1,6 +1,6 @@
 {
   "date": "2026-09-08",
-  "run_id": "51365840835",
+  "run_id": "51372610261",
   "workflow_run_attempt": "1",
   "workflow_retry_count": 2,
   "credential_health": {
@@ -183,16 +183,16 @@
   "is_trade_day": true,
   "calendar_status": "CHECKED",
   "market_closed": true,
-  "pipeline_started_at": "2026-12-23T23:20:58.191061+08:00",
-  "pipeline_completed_at": "2026-12-23T23:21:00.414670+08:00",
+  "pipeline_started_at": "2026-12-23T23:53:07.272517+08:00",
+  "pipeline_completed_at": "2026-12-23T23:53:09.751485+08:00",
   "steps": {
     "daily_data_preflight": {
       "status": "PASS",
       "artifact_path": null,
       "source_date": null,
       "quality": "PASS",
-      "started_at": "2026-12-23T23:20:58.191061+08:00",
-      "completed_at": "2026-12-23T23:20:59.375475+08:00",
+      "started_at": "2026-12-23T23:53:07.272517+08:00",
+      "completed_at": "2026-12-23T23:53:09.117816+08:00",
       "error": null,
       "retry_count": 0,
       "reused": false,
@@ -203,8 +203,8 @@
       "artifact_path": null,
       "source_date": null,
       "quality": null,
-      "started_at": "2026-12-23T23:20:59.375740+08:00",
-      "completed_at": "2026-12-23T23:21:00.347484+08:00",
+      "started_at": "2026-12-23T23:53:09.118078+08:00",
+      "completed_at": "2026-12-23T23:53:09.716665+08:00",
       "error": "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']",
       "retry_count": 2,
       "reused": false,
@@ -265,8 +265,8 @@
       "detail": "no probable plaintext secrets found"
     }
   ],
-  "started_at": "2026-12-23T23:20:58.191061+08:00",
-  "completed_at": "2026-12-23T23:21:00.414670+08:00",
+  "started_at": "2026-12-23T23:53:07.272517+08:00",
+  "completed_at": "2026-12-23T23:53:09.751485+08:00",
   "blocker": [
     "RuntimeError: Market Packet production gate failed: ['交易日判断', '涨跌停']"
   ],
