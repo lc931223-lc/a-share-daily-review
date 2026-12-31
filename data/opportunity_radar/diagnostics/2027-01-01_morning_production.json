@@ -1,0 +1,9 @@
+{
+  "trade_date": "2027-01-01",
+  "snapshot": "MORNING",
+  "observed_at": "2027-01-01T00:19:16.914372+08:00",
+  "status": "SKIPPED_NON_TRADING_DAY",
+  "run_id": "52998103874",
+  "retry_count": 0,
+  "sources": []
+}
